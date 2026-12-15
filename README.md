@@ -1,11 +1,3 @@
-<div align="center">
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2EA3F2&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Daryn;IT+Student+%7C+Future+Web+Developer;Learning+HTML%2C+CSS+%26+JavaScript;Exploring+React+%26+Next.js" alt="Typing SVG" />
-</a>
-
-</div>
-
 # ✨ Who am I?
 
 I'm **Daryn**, an IT student just starting out in web development. I'm gradually learning to build websites and web apps, one project at a time, and I'm excited to keep growing as a developer.
